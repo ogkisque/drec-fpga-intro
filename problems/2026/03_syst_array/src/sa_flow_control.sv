@@ -1,7 +1,7 @@
 module sa_flow_control #(
     parameter WIDTH      = 16,
     parameter SIZE       = 4,
-    parameter FIFO_ADDRW = $clog2(2 * SIZE)
+    parameter FIFO_ADDRW = $clog2(2 * SIZE + 1)
 ) (
     input  logic clk,
     input  logic rst_n,
